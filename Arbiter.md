@@ -1,5 +1,5 @@
 The Arbiter is a game instance which runs in the background and can start with the server to aid with desync solving.
 
-Being the "neutral side", it helps with deciding who is the culprit in a desync, especially when there are only 1 or 2 players online.
+Being the "neutral side", it helps with deciding which client is the culprit in a desync, especially when there are only 1 or 2 players online.
 
 It's turned on by default, but runs as a seperate process, so it shouldn't affect the game's performance unless you have an old CPU.
