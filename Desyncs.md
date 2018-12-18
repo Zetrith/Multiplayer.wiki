@@ -1,0 +1,3 @@
+Although many of the edge cases have been covered, the game can still sometimes desync. Most of the time it happens due to unsynchronized interface interactions.
+
+You can help patch desyncs by sending me the desync file on Discord. They are located in _MpDesyncs_ folder, next to game's saves folder. Please also describe what you were doing (clicking/seeing) just prior to getting the desync.
