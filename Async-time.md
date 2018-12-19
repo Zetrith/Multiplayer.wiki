@@ -1,4 +1,4 @@
-You might've noticed that there are some time control buttons placed around the interface in weird places.
+You might've noticed that there are time control buttons placed around the interface in some weird places.
 
 ![](https://i.imgur.com/PLPuDZJ.png)
 ![](https://i.imgur.com/gZpDudz.png)
