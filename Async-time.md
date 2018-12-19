@@ -1,0 +1,1 @@
+You might've noticed that there are some time control buttons placed around the interface in weird places.
