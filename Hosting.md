@@ -12,4 +12,4 @@ Steam connections need to be accepted by the host in the chat window:
 
 ## Direct
 (This is more of a advanced feature, so I recommend hosting on LAN or Steam if you just want to play with your friends)  
-You need to get your public IP address and do port forwarding (which is router-dependent, but many tutorials are available on the Internet). The mod binds and connects to port 30502 by default. The protocol is UDP.
+You need to get your public IP address and do port forwarding (which is router specific, but many tutorials are available on the Internet). The mod binds and connects to port 30502 by default. The protocol is UDP.
