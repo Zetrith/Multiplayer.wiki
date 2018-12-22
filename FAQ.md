@@ -3,12 +3,12 @@ The latest one, currently 1.0.2096
 
 
 **Is it one faction only?**  
-Currently everyone is cooperatively playing exactly the same game, with same maps, in the same faction.
+Currently everyone is cooperatively playing exactly the same game, with same maps, in the same faction.  
 Two player factions fighting will be more difficult to implement, because the game is hard coded in many places to only support one user-controlled faction. Nonetheless, PVP is still one of the main goals.
 
 
 **Are mods supported?**  
-Mods are currently unsupported and the mod list isn't checked before connecting, but XML mods (no dlls) and interface-only mods with no new gameplay logic should work. Of course, everyone joining needs to have the same mods installed, enabled in the same order.
+Mods are currently unsupported and the mod list isn't checked before connecting, but XML mods (no dlls) and interface-only mods with no new gameplay logic should work. Of course, everyone joining needs to have the same mods installed, enabled in the same order.  
 You should disable your mods before playing.
 
 
