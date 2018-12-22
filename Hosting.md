@@ -9,7 +9,7 @@ You can play with your Steam friends using the Steam integration.
 ![](https://i.imgur.com/3F8bn3Cl.png)  
 Steam connections need to be accepted by the host in the chat window:  
 ![](https://i.imgur.com/c3IAgjFl.png)  
-If you are having trouble connecting through Steam, the host should run the _/steaminfo_ chat command and send me its output on Discord.
+If you are having trouble connecting through Steam, the host should run the _/steaminfo_ chat command and private message me its output on Discord.
 
 ## Direct
 (This is more of a advanced feature, so LAN or Steam is recommended if you just want to play with your friends)  
