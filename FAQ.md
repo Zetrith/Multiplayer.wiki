@@ -12,7 +12,7 @@ Mods are currently unsupported, the mod list isn't checked before connecting and
 Despite this, some types of mods might work:
 * XML-only (no assemblies, e.g. Increased Stack, More Trade Ships)
 * Interface-only with no new gameplay logic (e.g. Interaction Bubbles, Color Coded Mood Bar)
-* Only affecting game creation (as multiplayer is hosted on already existing saves, e.g. Prepare Carefully)
+* Only affecting game creation (as multiplayer is hosted from already existing saves, e.g. Prepare Carefully)
 
 Of course, everyone joining needs to have the same mods installed, enabled in the same order.  
 
