@@ -2,6 +2,6 @@
 
 Although many of the edge cases have been covered, the game can still occasionally desync. Most of the time it happens due to unsynchronized interface interactions.
 
-You can help with desync patching by private messaging me desync files on Discord. They are located in _MpDesyncs_ folder, next to [game's saves folder](https://rimworldwiki.com/wiki/Save_file#Save_file_locations). The most useful ones are the very first ones after a period of everything behaving correctly (desyncs after trying to resync aren't helpful).
+You can help with desync patching by private messaging me desync files on Discord. They are located in _MpDesyncs_ folder, next to [game's saves folder](https://rimworldwiki.com/wiki/Save_file#Save_file_locations). The most useful ones are the very first ones after a period of everything behaving correctly.
 
 Please also describe what you were doing (clicking, seeing) just prior to getting the desync. Any bit of information more than just "i got desynced plz fix" helps.
