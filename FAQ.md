@@ -8,8 +8,12 @@ Two player factions fighting will be more difficult to implement, because the ga
 
 
 **Are mods supported?**  
-Mods are currently unsupported and the mod list isn't checked before connecting, but XML mods (no dlls) and interface-only mods with no new gameplay logic should work. Of course, everyone joining needs to have the same mods installed, enabled in the same order.  
-You should disable your mods before playing.
+Mods are currently unsupported, the mod list isn't checked before connecting and you should disable your mods before playing.  
+Despite this some types of mods might work:
+* XML-only (no dlls)
+* Interface-only with no new gameplay logic (e.g. Interaction Bubbles, Color Coded Mood Bar)
+
+Of course, everyone joining needs to have the same mods installed, enabled in the same order.  
 
 
 **Is dev mode supported in multiplayer?**  
