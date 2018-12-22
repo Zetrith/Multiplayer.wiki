@@ -15,4 +15,5 @@ If you are having trouble connecting through Steam, the host should run the _/st
 (This is more of a advanced feature, so LAN or Steam is recommended if you just want to play with your friends)  
 You need to get your public IP address and do port forwarding (which is router specific, but many tutorials are available on the Internet). The mod binds and connects to port 30502 by default. The protocol is UDP.
 
+
 Some users have reported that disabling your antivirus can help with connection issues.
