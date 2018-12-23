@@ -31,3 +31,7 @@ Yes.
 
 **Can I change my ingame username?**  
 The username can be changed in mod settings and set using -username=x command line argument
+
+
+**Can I play singleplayer with the mod enabled?**  
+Some harmless error messages might appear during loading, but overall singleplayer _should_ be unaffected.
