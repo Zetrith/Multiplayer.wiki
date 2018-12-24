@@ -2,7 +2,7 @@
 
 Although many of the edge cases have been covered, the game can still occasionally desync. Most of the time it happens due to unsynchronized interface interactions.
 
-You can help with desync patching by private messaging me desync files on Discord. They are located in _MpDesyncs_ folder, next to [game's saves folder](https://rimworldwiki.com/wiki/Save_file#Save_file_locations). The most useful ones are the very first ones after a period of everything behaving correctly. Desyncs after trying to resync are also useful, because they indicate there could be a problem with the arbiter.
+**You can help with desync patching by private messaging me desync files on Discord.** They are generated automatically on each desync and located in _MpDesyncs_ folder, next to [game's saves folder](https://rimworldwiki.com/wiki/Save_file#Save_file_locations). The most useful ones are the very first ones after a period of everything behaving correctly. Desyncs after trying to resync are also useful, because they indicate there could be a problem with the arbiter.
 
 You might need to host the file on some other site (Dropbox, Mediafire) as Discord's filesize limit is 8MB.
 
