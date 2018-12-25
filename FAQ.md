@@ -1,7 +1,3 @@
-**Which RimWorld version should I be using?**  
-The latest one, currently 1.0.2096
-
-
 **Is it one faction only?**  
 Currently everyone is cooperatively playing exactly the same game, with same maps, in the same faction.  
 Two player factions fighting will be more difficult to implement, because the game is hard coded in many places to only support one user-controlled faction. Nonetheless, PVP is still one of the main goals.
@@ -35,3 +31,7 @@ The username can be changed in mod settings and set using -username=x command li
 
 **Can I play singleplayer with the mod enabled?**  
 Some harmless error messages might appear during loading, but overall singleplayer _should_ be unaffected.
+
+
+**Which RimWorld version should I be using?**  
+The latest one, currently 1.0.2096
