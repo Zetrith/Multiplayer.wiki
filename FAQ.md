@@ -4,7 +4,7 @@ Two player factions fighting will be more difficult to implement, because the ga
 
 
 **Are mods supported?**  
-Only XML-only mods are currently supported, [more info](https://docs.google.com/document/d/1-zK_ltGBSYq9U5r8_K_cuLbZsjqjSPXtVSpAgdlLjcc)
+Only XML-only mods are currently supported, [more info](https://docs.google.com/document/d/1-zK_ltGBSYq9U5r8_K_cuLbZsjqjSPXtVSpAgdlLjcc).  
 Of course, everyone joining needs to have the same mods installed, enabled in the same order.  
 
 
