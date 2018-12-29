@@ -6,4 +6,6 @@ Although many of the edge cases have been covered, the game can still occasional
 
 You might need to host the file on some other site (Dropbox, Mediafire) as Discord's filesize limit is 8MB.
 
+Only the latest 10 desync files are kept, so you don't need to clear the folder.
+
 Please also describe what you were doing (clicking, seeing) just prior to getting the desync. Any bit of information more than just "i got desynced plz fix" helps.
