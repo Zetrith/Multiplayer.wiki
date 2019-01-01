@@ -1,3 +1,9 @@
+**I've installed the mod, but don't have the Multiplayer button in the main menu. What to do?**
+- If the mod appears in the mod list, but the version in the description says {{version}}, then you've downloaded the wrong file. Make sure you have the Multiplayer.zip file.
+- If you can't find the mod in the mod list, make sure the unzipped directory is only one level deep (not Multiplayer in Multiplayer).
+- Download from here: https://github.com/Zetrith/Multiplayer/releases
+
+
 **Is it one faction only?**  
 Currently everyone is cooperatively playing exactly the same game, with same maps, in the same faction.  
 Two player factions fighting will be more difficult to implement, because the game is hard coded in many places to only support one user-controlled faction. Nonetheless, PVP is still one of the main goals.
