@@ -1,1 +1,1 @@
-* No known issues on release 0.3
+* Sending transport pods into already generated maps or empty tiles desyncs
