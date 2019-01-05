@@ -4,3 +4,7 @@ Disabled incidents: caravan meeting and caravan demand (ambushes work)
 
 **Comms console**  
 Calling other factions is currently disabled as it's a seldom used feature and syncing it would require quite a lot of work.
+
+**Faction and settlement naming**
+
+**Changing the storyteller in-game**
