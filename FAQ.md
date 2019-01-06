@@ -35,3 +35,14 @@ Some harmless error messages might appear during loading, but overall singleplay
 
 **Which RimWorld version should I be using?**  
 The latest one, currently 1.0.2096
+
+
+**What is the maximum amount of players?**  
+The mod is very lightweight and the number is probably quite big, but the default and recommended max is 8.
+
+**Where can I find X on my computer?**  
+For Windows:
+- RimWorld installation: C:\Program Files (x86)\Steam\steamapps\common\RimWorld\
+- Game's log file: [rimworld]\RimWorldWin64_Data\output_log.txt
+- Arbiter's log file: [rimworld]\arbiter_log.txt
+- Game's data (saves, replays and desync files): %USERPROFILE%\AppData\LocalLow\Ludeon Studios\RimWorld by Ludeon Studios\
