@@ -46,3 +46,5 @@ For Windows:
 - Game's log file: [rimworld]\RimWorldWin64_Data\output_log.txt
 - Arbiter's log file: [rimworld]\arbiter_log.txt
 - Game's data (saves, replays and desync files): %USERPROFILE%\AppData\LocalLow\Ludeon Studios\RimWorld by Ludeon Studios\
+
+Note that log files reset on game's startup.
