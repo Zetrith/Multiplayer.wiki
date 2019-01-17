@@ -7,6 +7,4 @@ Calling other factions is currently disabled as it's a seldom used feature and s
 
 **Faction and settlement naming**
 
-**Changing the storyteller in-game**
-
 **Ransom demand event**
