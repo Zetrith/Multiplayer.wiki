@@ -1,7 +1,5 @@
-**I've installed the mod, but don't have the Multiplayer button in the main menu. What to do?**
-- If the mod appears in the mod list, but the version in the description says {{version}}, then you've downloaded the wrong file. Make sure you have the Multiplayer.zip file.
-- If you can't find the mod in the mod list, make sure the unzipped directory is only one level deep (not Multiplayer in Multiplayer).
-- Download from here: https://github.com/Zetrith/Multiplayer/releases
+**I've installed the mod, but don't have the Multiplayer button in the main menu. What to do?**  
+Make sure you've downloaded the mod from here: https://github.com/Zetrith/Multiplayer/releases and not using the green "Clone or download" button.
 
 
 **Is it one faction only?**  
