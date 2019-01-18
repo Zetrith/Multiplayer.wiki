@@ -9,7 +9,7 @@ You can play with your Steam friends using the Steam integration.
 ![](https://i.imgur.com/3F8bn3Cl.png)  
 Steam connections need to be accepted by the host in the chat window:  
 ![](https://i.imgur.com/c3IAgjFl.png)  
-Note that host's profile can't be private.
+Note that host's Steam profile can't be private.
 
 ## Direct
 (LAN or Steam is recommended if you just want to play with your friends)  
