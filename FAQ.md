@@ -19,7 +19,7 @@ Most mods aren't supported yet. Playing with no mods/only popular ones is strong
 Yes.
 
 **Can I change my ingame username?**  
-The username can be changed in the mod settings and set using -username=x command line argument
+The username can be changed in the mod options.
 
 **Can I play singleplayer with the mod enabled?**  
 Singleplayer games should be unaffected.
