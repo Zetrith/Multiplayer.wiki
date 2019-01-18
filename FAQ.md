@@ -10,7 +10,7 @@ Two player factions fighting will be more difficult to implement, because the ga
 
 
 **Are mods supported?**  
-Playing with mods is not recommended, [more info](https://docs.google.com/document/d/1-zK_ltGBSYq9U5r8_K_cuLbZsjqjSPXtVSpAgdlLjcc).  
+Most mods aren't supported yet. Playing with no mods/only popular ones is strongly recommended, as that will make analyzing desyncs a lot easier. [**More info**](https://docs.google.com/document/d/1-zK_ltGBSYq9U5r8_K_cuLbZsjqjSPXtVSpAgdlLjcc)  
 
 
 **Is dev mode supported in multiplayer?**  
@@ -21,23 +21,19 @@ No.
 Yes.
 
 
-**What is the default direct connect port and what is the protocol?**  
-30502 and UDP
-
-
 **Can I change my ingame username?**  
-The username can be changed in mod settings and set using -username=x command line argument
+The username can be changed in the mod settings and set using -username=x command line argument
 
 
 **Can I play singleplayer with the mod enabled?**  
-Some harmless error messages might appear during loading, but overall singleplayer _should_ be unaffected.
+Singleplayer games should be unaffected.
 
 
 **Which RimWorld version should I be using?**  
-The latest one, currently 1.0.2096
+The same one as the host. The latest version is always recommended though.
 
 
-**What is the maximum amount of players?**  
+**What is the maximum amount of players online?**  
 The mod is very lightweight and the number is probably quite big, but the default and recommended max is 8.
 
 **Where can I find X on my computer?**  
