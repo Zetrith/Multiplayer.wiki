@@ -11,8 +11,10 @@ Steam connections need to be accepted by the host in the chat window:
 ![](https://i.imgur.com/c3IAgjFl.png)  
 
 ## Direct
-(This is more of a advanced feature, so LAN or Steam is recommended if you just want to play with your friends)  
+(LAN or Steam is recommended if you just want to play with your friends)  
 You need to get your public IP address and do port forwarding (which is router specific, but many tutorials are available on the Internet). The mod binds and connects to port 30502 by default. The protocol is UDP.
+
+Connecting using a VPN service like Hamachi is also possible. For Hamachi, the host needs to direct host on his IPv4 address and then players can connect to that IP.
 
 
 Some users have reported that disabling your antivirus can help with connection issues.
