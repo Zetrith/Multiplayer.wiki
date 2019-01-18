@@ -13,9 +13,9 @@ Note that host's Steam profile can't be private.
 
 ## Direct
 (LAN or Steam is recommended if you just want to play with your friends)  
-You need to get your public IP address and do port forwarding (which is router specific, but many tutorials are available on the Internet). The mod binds and connects to port 30502 by default. The protocol is UDP.
+You need to get your public IP address and do port forwarding (which is router specific, but many tutorials are available on the Internet). The mod binds and connects to port 30502 by default. The protocol is UDP. Make sure a firewall isn't blocking your connection (especially if you are on Windows).
 
-Connecting using a VPN service like Hamachi is also possible. For Hamachi, the host needs to direct host on his IPv4 address and then players can connect to that IP.
+Connecting using a VPN service like Hamachi is also possible. For Hamachi, the host needs to direct host on his IPv4 address, then players should connect to that IP.
 
 
 Some users have reported that disabling your antivirus can help with connection issues.
