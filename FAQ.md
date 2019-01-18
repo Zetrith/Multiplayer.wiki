@@ -14,7 +14,7 @@ Most mods aren't supported yet. Playing with no mods/only popular ones is strong
 
 
 **Is dev mode supported in multiplayer?**  
-No.
+[Debug mode](https://github.com/Zetrith/Multiplayer/wiki/Debug-mode) is avaiable since version 0.4.
 
 
 **Is the storyteller enabled?**  
