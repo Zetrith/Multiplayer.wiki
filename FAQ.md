@@ -1,3 +1,9 @@
+**How do I install this thing?**
+- Download Multiplayer.zip and unpack it into the Mods folder
+- You need to order the mod right below Core (above any other mod [this includes HugsLib]).
+
+Here's a more detailed guide: https://ludeon.com/forums/index.php?topic=6223.0
+
 **I've installed the mod, but don't have the Multiplayer button in the main menu. What to do?**  
 Make sure you've downloaded the mod from here: https://github.com/Zetrith/Multiplayer/releases and not using the green "Clone or download" button.
 
