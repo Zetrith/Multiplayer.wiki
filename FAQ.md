@@ -1,5 +1,5 @@
 **How do I install this thing?**
-- Download Multiplayer.zip and unpack it into the Mods folder
+- Download Multiplayer.zip and unpack it into the Mods folder (in RimWorld installation folder)
 - You need to order the mod right below Core (above any other mod [this includes HugsLib]).
 
 Here's a more detailed guide: https://ludeon.com/forums/index.php?topic=6223.0
