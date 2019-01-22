@@ -3,7 +3,8 @@ Any events potentially changing the contents of caravans would need to either pa
 Disabled incidents: caravan meeting and caravan demand (ambushes work)
 
 **Comms console**  
-Calling other factions is currently disabled as it's a seldom used feature and syncing it would require quite a lot of work.
+Calling other factions is currently disabled as it's a seldom used feature and syncing it would require quite a lot of work.  
+Trading with orbital ships works.
 
 **Faction and settlement naming**
 
