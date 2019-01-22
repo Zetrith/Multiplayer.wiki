@@ -1,1 +1,1 @@
-* Although it's been mostly fixed in 0.4, playing on different languages can still occasionally desync. Everyone should play on the same language as the host.
+* Music stops playing after an autosave happens
