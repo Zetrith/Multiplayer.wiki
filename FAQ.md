@@ -6,7 +6,8 @@
 Here's a more detailed guide: https://ludeon.com/forums/index.php?topic=6223.0
 
 **I've installed the mod, but don't have the Multiplayer button in the main menu. What to do?**  
-Make sure you've downloaded the mod from here: https://github.com/Zetrith/Multiplayer/releases and not using the green "Clone or download" button.
+- Make sure you've downloaded the mod from here: https://github.com/Zetrith/Multiplayer/releases and not using the green "Clone or download" button.
+- Make sure the Multiplayer folder is not two levels deep (no Multiplayer in Multiplayer folder)
 
 **Is this mod released on Steam?**  
 Not yet. A Workshop release will be available after the mod gets more stable.
