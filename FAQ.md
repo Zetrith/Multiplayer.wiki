@@ -1,13 +1,6 @@
-**How do I install this thing?**
-- Download Multiplayer.zip and unpack it into the Mods folder (in RimWorld installation folder)
-- In the ingame mod list, enable and order the mod right below Core (Core->Multiplayer->other mods)
-- The mod has no external dependencies
-
-Here's a more detailed guide: https://ludeon.com/forums/index.php?topic=6223.0
-
+**How do I install this thing?**  
 **I've installed the mod, but don't have the Multiplayer button in the main menu. What to do?**  
-- Make sure you've downloaded the mod from here: https://github.com/Zetrith/Multiplayer/releases and not using the green "Clone or download" button.
-- Make sure the Multiplayer folder is not two levels deep (no Multiplayer in Multiplayer folder)
+See [Installation](https://github.com/Zetrith/Multiplayer/wiki/Installation)
 
 **Is this mod released on Steam?**  
 Not yet. A Workshop release will be available after the mod gets more stable.
@@ -17,7 +10,7 @@ Currently everyone is cooperatively playing exactly the same game, with same map
 Two player factions fighting will be more difficult to implement, because the game is hard coded in many places to only support one user-controlled faction. Nonetheless, PVP is still one of the main goals.
 
 **Are mods supported?**  
-See [mod support](https://github.com/Zetrith/Multiplayer/wiki/Mod-support)
+See [Mod support](https://github.com/Zetrith/Multiplayer/wiki/Mod-support)
 
 **Is dev mode supported in multiplayer?**  
 [Debug mode](https://github.com/Zetrith/Multiplayer/wiki/Debug-mode) is available since version 0.4.
