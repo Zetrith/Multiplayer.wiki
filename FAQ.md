@@ -1,6 +1,6 @@
 **How do I install this thing?**
 - Download Multiplayer.zip and unpack it into the Mods folder (in RimWorld installation folder)
-- In the ingame mod list, enable and order the mod right below Core (Core->Multiplayer->other)
+- In the ingame mod list, enable and order the mod right below Core (Core->Multiplayer->other mods)
 - The mod has no external dependencies
 
 Here's a more detailed guide: https://ludeon.com/forums/index.php?topic=6223.0
