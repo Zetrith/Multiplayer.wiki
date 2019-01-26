@@ -17,8 +17,7 @@ Currently everyone is cooperatively playing exactly the same game, with same map
 Two player factions fighting will be more difficult to implement, because the game is hard coded in many places to only support one user-controlled faction. Nonetheless, PVP is still one of the main goals.
 
 **Are mods supported?**  
-[Mod support doc](https://docs.google.com/document/d/1-zK_ltGBSYq9U5r8_K_cuLbZsjqjSPXtVSpAgdlLjcc)  
-Most mods aren't supported yet. Playing with no mods/only popular ones is strongly recommended, as that will make analyzing desyncs a lot easier.
+See [mod support](https://github.com/Zetrith/Multiplayer/wiki/Mod-support)
 
 **Is dev mode supported in multiplayer?**  
 [Debug mode](https://github.com/Zetrith/Multiplayer/wiki/Debug-mode) is available since version 0.4.
