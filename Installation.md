@@ -6,6 +6,6 @@
 * Connect and play using the Multiplayer button  
 ![](https://i.imgur.com/VNO5Tyo.png)  
 
-Make sure you've downloaded the correct file from the correct page if the button doesn't appear.
+If the button still doesn't appear make absolutely sure you've downloaded the mod from https://github.com/Zetrith/Multiplayer/releases
 
 (The mod isn't available on the Steam Workshop yet)
