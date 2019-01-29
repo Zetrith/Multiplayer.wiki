@@ -8,4 +8,6 @@
 
 If the button still doesn't appear make absolutely sure you've downloaded the mod from https://github.com/Zetrith/Multiplayer/releases
 
+You can safely delete the Multiplayer folder if you are updating the mod.
+
 (The mod isn't available on the Steam Workshop yet)
