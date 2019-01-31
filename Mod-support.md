@@ -1,6 +1,6 @@
 The sheer variety of RimWorld mods makes supporting all of them in multiplayer a difficult task.
 
-**All XML mods are supported and work correctly.** You can highlight XML mods by holding Shift in the ingame mod list (after enabling Multiplayer, of course).  
+- **All XML mods are supported and work correctly.** You can highlight XML mods by holding Shift in the ingame mod list (after enabling Multiplayer, of course).  
 Examples: _More Trade Ships, Increased Stack, P-Music, EPOE_
 
 These types of mods have a high chance of working:
