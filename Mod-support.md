@@ -17,7 +17,7 @@ Mod desyncs are usually caused by new GUI elements (although that's not always t
 
 ## Links
 
-[Mod compatibility spreadsheet](https://docs.google.com/spreadsheets/d/1jaDxV8F7bcz4E9zeIRmZGKuaX7d0kvWWq28aKckISaY/preview) (also accessible using bot commands on Discord)
+[Mod compatibility spreadsheet](https://docs.google.com/spreadsheets/d/1jaDxV8F7bcz4E9zeIRmZGKuaX7d0kvWWq28aKckISaY/edit) (also accessible using bot commands on Discord)
 
 [Steam collection of compatible mods](https://steamcommunity.com/sharedfiles/filedetails/?id=1618452047) (with config files for easier setup)
 
