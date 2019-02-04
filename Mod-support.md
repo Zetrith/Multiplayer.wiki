@@ -13,7 +13,7 @@ Examples: _Numbers, Color Coded Mood Bar_
 Examples: _RT Fuse_
 - Not affecting gameplay (e.g. mod loaders)
 
-Mod desyncs are usually caused by new GUI elements (although that's not always the case). An API and a compatibility guide will be released soon.
+Modded desyncs are usually caused by mods adding new GUI elements (although that's not always the case). Such mods are currently unsupported. An API and a compatibility guide will be released soon.
 
 ## Links
 
