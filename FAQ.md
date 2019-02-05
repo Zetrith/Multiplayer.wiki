@@ -12,6 +12,10 @@ Two player factions fighting will be more difficult to implement, because the ga
 **Are mods supported?**  
 See [Mod support](https://github.com/Zetrith/Multiplayer/wiki/Mod-support)
 
+**How do I save a multiplayer game?**  
+You can save using the "Save replay" button in ESC menu or using the /autosave chat command. You can also wait for the regular autosave.  
+Multiplayer saves are called replays and are separate from the vanilla ones. They are listed under the Host tab in the main Multiplayer menu.
+
 **Is dev mode supported in multiplayer?**  
 [Debug mode](https://github.com/Zetrith/Multiplayer/wiki/Debug-mode) is available since version 0.4.
 
@@ -29,10 +33,6 @@ The same one as the host. The latest version is always recommended though.
 
 **What is the maximum amount of players online?**  
 The mod is very lightweight and the number is probably quite big, but the default and recommended max is 8.
-
-**How do I save a multiplayer game?**  
-You can save using the "Save replay" button in ESC menu or using the /autosave chat command. You can also wait for the regular autosave.  
-Multiplayer saves are called replays and are separate from the vanilla ones. They are listed under the Host tab in the main Multiplayer menu.
 
 **Where can I find X on my computer?**  
 For Windows:
