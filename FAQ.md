@@ -2,8 +2,11 @@
 **I've installed the mod, but don't have the Multiplayer button in the main menu. What to do?**  
 See [Installation](https://github.com/Zetrith/Multiplayer/wiki/Installation)
 
-**Is this mod released on Steam?**  
+**Is the mod available through Steam?**  
 Not yet. A Workshop release will be available after the mod gets more stable.
+
+**Does it work between different operating systems?**  
+Yes, there should be no problems with cross-os games.
 
 **Is it one faction only?**  
 Currently everyone is cooperatively playing exactly the same game, with same maps, in the same faction.  
