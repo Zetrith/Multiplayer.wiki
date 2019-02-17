@@ -11,7 +11,7 @@ Examples: _Prepare Carefully_
 Examples: _Numbers, Color Coded Mood Bar_
 - With new gameplay logic but no custom interfaces  
 Examples: _RT Fuse_
-- Not affecting gameplay (e.g. mod loaders)
+- Not affecting gameplay (e.g. mod managers)
 
 Modded desyncs are usually caused by mods adding new GUI elements (although that's not always the case). Such mods are currently unsupported. An API and a compatibility guide will be released soon.
 
